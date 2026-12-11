@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite
+*.sqlite3
+.env
+.venv/
+venv/
+.validate_data/
+todo_data/
+shorturl_data/
+.DS_Store
